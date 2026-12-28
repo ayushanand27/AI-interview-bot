@@ -4,7 +4,7 @@
 
 AI-powered hiring flow: **Jobs → ATS shortlist → Assessment invites → Live coding rooms**. Candidates take proctored async assessments or join collaborative live rooms; recruiters create mixed question-type assessments and review results.
 
-**Repo:** https://github.com/ayushanand27/AI-interview-bot
+I built and deployed it during my GenAI internship at SmartSkale (2026). CI runs 28 backend tests, the frontend unit tests, a type-checked build and a dependency audit on every push.
 
 ## Live Demo
 
@@ -16,6 +16,8 @@ AI-powered hiring flow: **Jobs → ATS shortlist → Assessment invites → Live
 | **Host** | AWS EC2 `t3.micro` (Ubuntu 24.04, Mumbai) + nginx + Let's Encrypt |
 | **Stack** | FastAPI + React (Vite) + Postgres (RDS, prod) / Postgres (Docker, local) + Groq |
 
+> The demo runs on one small server and is not always up. If it doesn't open, run it with the steps in [Local development](#local-development).
+>
 > Webcam / microphone need a **secure context** (`https://` or `localhost`). The live site uses free DuckDNS + Let's Encrypt SSL.
 
 ### Quick demo path
